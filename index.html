@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Rotation Control Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="info">
+    <h2>3D Rotation Control</h2>
+    <p>Crystal object placed at <strong>Origin (0,0,0)</strong></p>
+  </div>
+
+  <div id="controls">
+    <strong>Controls</strong><br>
+    <kbd>x</kbd> / <kbd>X</kbd> → Rotate X-axis (±)<br>
+    <kbd>y</kbd> / <kbd>Y</kbd> → Rotate Y-axis (±)<br>
+    <kbd>z</kbd> / <kbd>Z</kbd> → Rotate Z-axis (±)
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.128.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.128.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
